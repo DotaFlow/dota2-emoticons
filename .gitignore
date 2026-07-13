@@ -1,0 +1,7 @@
+node_modules/
+.tmp-frames-*/
+*.log
+.idea
+convert-emoticons.js
+package.json
+package-lock.json
