@@ -8,7 +8,7 @@
   },
   "homepage": "https://dotaflow.com/github",
   "repository": {
-    "url": "https://github.com/z3nnik/steam_dota_parser"
+    "url": "https://github.com/DotaFlow/dota2-emoticons"
   },
   "description": "Convert Dota 2 emoticon sprite sheets to GIF / Telegram animated emoji (WEBM). DotaFlow project",
   "scripts": {
