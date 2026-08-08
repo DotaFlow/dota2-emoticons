@@ -1,0 +1,26 @@
+{
+  "name": "dota-emoticon",
+  "version": "1.0.0",
+  "type": "module",
+  "author": {
+    "name": "DotaFlow",
+    "email": "contact@dotaflow.com"
+  },
+  "homepage": "https://dotaflow.com/github",
+  "repository": {
+    "url": "https://github.com/z3nnik/steam_dota_parser"
+  },
+  "description": "Convert Dota 2 emoticon sprite sheets to GIF / Telegram animated emoji (WEBM). DotaFlow project",
+  "scripts": {
+    "convert": "node convert-emoticons.js",
+    "convert:gif": "node convert-emoticons.js --format gif",
+    "convert:webm": "node convert-emoticons.js --format webm"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "sharp": "^0.33.5"
+  }
+}
